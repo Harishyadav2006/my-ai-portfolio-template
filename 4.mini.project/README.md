@@ -1,7 +1,7 @@
 # Stock Price Trend Narrator
 
 A Streamlit learning application that summarizes historical stock-price behaviour using Pandas and the Groq API. It is not investment advice and does not forecast prices.
-
+App Link:https://my-ai-portfolio-template-3i88jfedevchjw9appavssm.streamlit.app/
 ## Features
 - CSV upload and validation (minimum 250 rows)
 - Daily percentage returns, 20-observation moving average, rolling volatility, and largest daily movements
